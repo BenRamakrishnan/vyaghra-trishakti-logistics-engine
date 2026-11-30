@@ -1,0 +1,20 @@
+{
+  "name": "logistics-optimization-engine",
+  "version": "1.0.0",
+  "description": "Interactive Capacitated Vehicle Routing Problem (CVRPTW) & Fleet Dispatch Optimization Command Center",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-engine.js"
+  },
+  "keywords": [
+    "logistics",
+    "vrp",
+    "cvrptw",
+    "route-optimization",
+    "clarke-wright",
+    "2-opt",
+    "fleet-management"
+  ],
+  "license": "MIT"
+}

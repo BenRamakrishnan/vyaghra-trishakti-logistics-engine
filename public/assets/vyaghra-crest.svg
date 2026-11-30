@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <!-- Eagle Crown: Electric Cobalt & Royal Gold -->
+    <linearGradient id="eagleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <!-- Tiger Center: Blaze Vermilion-Orange & Amber -->
+    <linearGradient id="tigerGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="45%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+    <!-- Shark & Blue Whale Flanks: Popping Emerald Jade & Teal -->
+    <linearGradient id="oceanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <radialGradient id="shieldBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#070a12" />
+    </radialGradient>
+  </defs>
+
+  <!-- Crisp High-Contrast Shield Medallion -->
+  <rect x="6" y="6" width="228" height="228" rx="44" fill="url(#shieldBg)" stroke="#f97316" stroke-width="4" />
+  <circle cx="120" cy="120" r="100" stroke="#2563eb" stroke-width="1.8" stroke-opacity="0.55" stroke-dasharray="6 4" />
+
+  <!-- ============================================================
+       TOP CROWN: SOARING EAGLE (ELECTRIC COBALT & SKY — RAIL & VISION)
+       ============================================================ -->
+  <g id="soaring-eagle">
+    <path d="M24 74 C50 42, 84 38, 108 56 L120 40 L132 56 C156 38, 190 42, 216 74 C194 65, 168 65, 146 74 C166 57, 186 57, 202 65 C176 50, 152 52, 134 67 L120 55 L106 67 C88 52, 64 50, 38 65 C54 57, 74 57, 94 74 C72 65, 46 65, 24 74 Z"
+          fill="url(#eagleGrad)" stroke="#bae6fd" stroke-width="1.3" stroke-linejoin="round" />
+    <path d="M44 82 C66 72, 90 72, 108 82 M196 82 C174 72, 150 72, 132 82"
+          stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M113 47 L120 31 L127 47 L120 57 Z" fill="#ffffff" />
+    <path d="M120 23 L125 34 L120 38 L115 34 Z" fill="#fbbf24" />
+  </g>
+
+  <!-- ============================================================
+       LEFT FLANK: OCEANIC SHARK (EMERALD JADE — ARABIAN SEA)
+       ============================================================ -->
+  <g id="flanking-shark">
+    <path d="M44 178 C20 150, 18 110, 42 86 C37 109, 42 134, 58 154 C48 134, 48 114, 56 98 L40 112 L22 106 L33 122 C27 140, 34 160, 52 178 L42 192 L58 184 L65 194 C58 184, 52 180, 44 178 Z"
+          fill="url(#oceanGrad)" stroke="#a7f3d0" stroke-width="1.3" stroke-linejoin="round" />
+    <path d="M43 108 L49 112 M42 114 L48 118 M42 120 L48 124" stroke="#070a12" stroke-width="1.6" stroke-linecap="round" />
+    <circle cx="43" cy="98" r="2" fill="#ffffff" />
+  </g>
+
+  <!-- ============================================================
+       RIGHT FLANK: BLUE WHALE (EMERALD JADE — BAY OF BENGAL)
+       ============================================================ -->
+  <g id="flanking-whale">
+    <path d="M196 178 C220 150, 222 110, 198 86 C203 109, 198 134, 182 154 C192 134, 192 114, 184 98 L202 114 L218 110 L205 124 C213 142, 206 160, 188 178 L200 192 L182 184 L175 194 C180 184, 188 180, 196 178 Z"
+          fill="url(#oceanGrad)" stroke="#a7f3d0" stroke-width="1.3" stroke-linejoin="round" />
+    <path d="M196 106 C198 122, 194 138, 186 150 M201 112 C202 126, 198 140, 190 154"
+          stroke="#ecfdf5" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85" />
+    <circle cx="196" cy="98" r="2" fill="#ffffff" />
+  </g>
+
+  <!-- ============================================================
+       CENTERPIECE: ROYAL BENGAL TIGER (BLAZE ORANGE — NATIONAL HIGHWAYS)
+       ============================================================ -->
+  <g id="center-bengal-tiger">
+    <path d="M81 91 L72 72 L94 79 C102 73, 110 71, 120 71 C130 71, 138 73, 146 79 L168 72 L159 91 C169 106, 171 126, 161 146 L146 169 L132 183 L120 189 L108 183 L94 169 L79 146 C69 126, 71 106, 81 91 Z"
+          fill="url(#tigerGrad)" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" />
+    <path d="M79 78 L88 83 L82 89 Z M161 78 L152 83 L158 89 Z" fill="#070a12" />
+    <path d="M120 77 L120 98 M109 81 L113 94 M131 81 L127 94" stroke="#070a12" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M77 112 L94 116 M75 124 L92 126 M81 136 L96 136" stroke="#070a12" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M163 112 L146 116 M165 124 L148 126 M159 136 L144 136" stroke="#070a12" stroke-width="3.5" stroke-linecap="round" />
+
+    <polygon points="93,106 108,112 104,119 89,113" fill="#070a12" />
+    <polygon points="147,106 132,112 136,119 151,113" fill="#070a12" />
+    <polygon points="95,108 106,112 103,116 93,112" fill="#ffffff" />
+    <polygon points="145,108 134,112 137,116 147,112" fill="#ffffff" />
+
+    <path d="M112 112 L128 112 L132 136 L120 146 L108 136 Z" fill="#ea580c" stroke="#070a12" stroke-width="1.8" />
+    <polygon points="112,134 128,134 120,145" fill="#070a12" />
+
+    <path d="M101 144 C101 156, 114 160, 120 152 C126 160, 139 156, 139 144"
+          fill="#ffffff" stroke="#070a12" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M106 156 L110 168 L115 158 M134 156 L130 168 L125 158" fill="#ffffff" stroke="#070a12" stroke-width="1.3" />
+    <path d="M110 171 L120 178 L130 171" stroke="#070a12" stroke-width="2.6" stroke-linecap="round" />
+  </g>
+
+  <!-- Base Tri-Modal Waves -->
+  <path d="M54 198 C76 188, 100 206, 120 196 C140 206, 164 188, 186 198"
+        stroke="url(#oceanGrad)" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M70 209 C90 201, 108 214, 120 206 C132 214, 150 201, 170 209"
+        stroke="url(#eagleGrad)" stroke-width="2.5" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vyaghra Trishakti — Sovereign Tri-Modal Logistics Optimization Engine of Bharat</title>
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link
+    href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&f[]=clash-display@600,700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- ========================================================================
+       VIEW 1: HALLMARK WAYFIND + RIM ARCHITECTURAL BRIEFING & LIVE BOARD
+       ======================================================================== -->
+  <div id="briefingView" class="briefing-view">
+    <!-- Slim 44px Single-Line Edge-Aligned Top Bar (No Logo/Name on Side) -->
+    <header class="briefing-nav">
+      <div class="briefing-nav-inner">
+        <nav class="briefing-links" aria-label="Section navigation">
+          <a href="#sec-live-board" class="nav-anchor">Live Corridor Board</a>
+          <a href="#sec-bento" class="nav-anchor">Tri-Beast Architecture</a>
+          <a href="#sec-compare" class="nav-anchor">Before vs. After Math</a>
+          <a href="#sec-guide" class="nav-anchor">Operator Protocol</a>
+        </nav>
+
+        <div class="briefing-nav-actions">
+          <button type="button" id="briefingThemeToggleBtn" class="wf-btn wf-btn-nav" title="Switch between Wayfind Platform (Light) and Rim Instrument (Dark)">
+            Theme: Platform Light
+          </button>
+          <button type="button" id="briefingStartTourBtn" class="wf-btn wf-btn-nav" title="Open Command Center with the 7-step interactive spotlight guide">
+            Interactive Guide
+          </button>
+          <button type="button" id="navLaunchEngineBtn" class="wf-btn wf-btn-cobalt compact">
+            Open Command Console
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- COMPOSITION 1: WAYFIND STAGE & OVERLAPPING DEPARTURE PLATE HERO -->
+    <section class="wf-hero">
+      <div class="wf-container wf-hero-grid">
+        <div class="wf-hero-copy">
+          <div class="wf-status-line">
+            <span class="wf-live-square"></span>
+            <span>VYAGHRA TRISHAKTI // INDIA TRI-MODAL CVRPTW ENGINE</span>
+          </div>
+
+          <h1 class="wf-display-head">
+            Route the subcontinent on one mathematical clock.
+          </h1>
+
+          <p class="wf-lead">
+            Simultaneous multi-stop optimization across India’s National Highways, Dedicated Freight Corridors (WDFC/EDFC), and Sagarmala coastal ports. Built in Indian Rupees (₹) to eliminate deadhead distance and manual dispatch waste.
+          </p>
+
+          <div class="wf-cta-pair">
+            <button type="button" id="heroLaunchEngineBtn" class="wf-btn wf-btn-cobalt wf-btn-lg">
+              Enter Live Command Console
+            </button>
+            <button type="button" id="heroLaunchWithGuideBtn" class="wf-btn wf-btn-outline wf-btn-lg">
+              Start 7-Step Interactive Guide
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Stage: Framed Engraved Crest + Overlapping Wayfind Departure Plate -->
+        <div class="wf-hero-stage">
+          <div class="wf-crest-frame">
+            <img
+              src="/assets/vyaghra-emblem.jpg"
+              alt="Vyaghra Trishakti Royal Heraldic Crest — Bengal Tiger center, Garuda Eagle crown, Shark and Blue Whale flanks"
+              class="wf-crest-photo"
+            />
+            <div class="wf-crest-caption">
+              <span>VYAGHRA (TIGER: LAND)</span>
+              <span>GARUDA (EAGLE: RAIL/VISION)</span>
+              <span>MAKARA (SHARK/WHALE: SEA)</span>
+            </div>
+          </div>
+
+          <!-- Overlapping Live Telemetry Departure Board (Wayfind Signature) -->
+          <aside class="wf-departure-card" aria-label="Live Pan-India Optimization Readout">
+            <div class="wf-dep-top">
+              <strong>JNPT Nhava Sheva MMLP</strong>
+              <div class="wf-dep-squares">
+                <span class="sq-orange" title="Road (NH)"></span>
+                <span class="sq-cobalt" title="Rail (DFC)"></span>
+                <span class="sq-emerald" title="Sea (Sagarmala)"></span>
+              </div>
+            </div>
+
+            <div class="wf-dep-board">
+              <div class="wf-dep-group-label">
+                <span class="sq-orange"></span> National Highway HCV Fleet
+              </div>
+              <div class="wf-dep-row">
+                <span>Pune • Surat • Bengaluru • Jaipur</span>
+                <strong class="wf-amber-fig">₹2.78L</strong>
+              </div>
+
+              <div class="wf-dep-group-label">
+                <span class="sq-cobalt"></span> WDFC / EDFC Double-Stack Rail
+              </div>
+              <div class="wf-dep-row">
+                <span>Dadri NCR • Nagpur • Dankuni</span>
+                <strong class="wf-amber-fig">₹2.84L</strong>
+              </div>
+
+              <div class="wf-dep-group-label">
+                <span class="sq-emerald"></span> Sagarmala Coastal Feeder Vessels
+              </div>
+              <div class="wf-dep-row">
+                <span>Mundra • Kochi • Chennai • Vizag</span>
+                <strong class="wf-amber-fig">₹3.87L</strong>
+              </div>
+            </div>
+
+            <div class="wf-dep-amber-plate">
+              <span class="wf-plate-kicker">Verified Cycle Reduction vs. Manual</span>
+              <div class="wf-plate-main">Save ₹2,94,934 / cycle</div>
+              <span class="wf-plate-sub">-23.7% cost • 7,522.8 km overlap cut • ₹8.84 Cr/yr</span>
+            </div>
+
+            <div class="wf-dep-foot">
+              <span class="wf-live-dot-blue">● Live Solver Ready</span>
+              <span>4 Algorithms • 1.3 ms</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPOSITION 2: RIM 12-COLUMN ARCHITECTURAL FIGURES STRIP (NO ROUNDED CARDS) -->
+    <section class="rim-figures-section">
+      <div class="wf-container">
+        <div class="wf-split-head">
+          <h2>Measured across twenty-four Indian freight hubs</h2>
+          <p>Every dispatch cycle solves the Naive Manual Baseline and the Bharat Hybrid Metaheuristic side by side.</p>
+        </div>
+
+        <div class="rim-figures-grid">
+          <div class="rim-figure-cell">
+            <div class="rim-big-num">₹9,50,499</div>
+            <div class="rim-num-meta">Optimized Pan-India cycle cost (down from ₹12,45,433 manual baseline)</div>
+          </div>
+          <div class="rim-figure-cell">
+            <div class="rim-big-num">7,523<span class="rim-unit">km</span></div>
+            <div class="rim-num-meta">Criss-crossing highway, rail, and coastal deadhead distance eliminated (-23.4%)</div>
+          </div>
+          <div class="rim-figure-cell">
+            <div class="rim-big-num cobalt">1.3<span class="rim-unit">ms</span></div>
+            <div class="rim-num-meta">Clarke-Wright Savings + 2-Opt + Cross-Carrier Swap convergence time</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPOSITION 3: WAYFIND FULL-BLEED INK BAND & LIVE INTERACTIVE CORRIDOR SWITCHER -->
+    <section id="sec-live-board" class="wf-ink-band">
+      <div class="wf-container">
+        <div class="wf-ink-header">
+          <div>
+            <h2 class="wf-ink-title">Three domains, four Indian corridors.</h2>
+            <p class="wf-ink-sub">
+              Select a freight grid below to inspect its live optimized carrier assignments, corridor distances, and Rupee expenditure.
+            </p>
+          </div>
+
+          <!-- shadcn ToggleGroup Square Joined Cells -->
+          <div class="wf-corridor-switcher" id="landingCorridorSwitcher" role="group" aria-label="Select India Freight Corridor">
+            <button type="button" class="wf-switch-cell active" data-preview-city="pan_india">All-India Grid</button>
+            <button type="button" class="wf-switch-cell" data-preview-city="western_corridor">Western DFC</button>
+            <button type="button" class="wf-switch-cell" data-preview-city="southern_peninsula">Southern Peninsula</button>
+            <button type="button" class="wf-switch-cell" data-preview-city="eastern_industrial">Eastern Sagarmala</button>
+          </div>
+        </div>
+
+        <!-- Live Dynamic Departure Table (populated by app.js from real LogisticsEngine.optimize) -->
+        <div class="wf-board-table-wrap">
+          <table class="wf-board-table">
+            <thead>
+              <tr>
+                <th>Mode</th>
+                <th>Carrier Callsign &amp; Equipment</th>
+                <th>Assigned Indian Hubs (Sequence)</th>
+                <th>Corridor Distance</th>
+                <th>Cycle Cost (INR)</th>
+                <th>Payload Fill</th>
+              </tr>
+            </thead>
+            <tbody id="landingLiveBoardBody"></tbody>
+          </table>
+        </div>
+
+        <div class="wf-board-footer-bar">
+          <div id="landingBoardSummaryText" class="wf-board-summary">
+            ● Live calculation from LogisticsEngine.optimize()
+          </div>
+          <button type="button" id="boardOpenConsoleBtn" class="wf-btn wf-btn-amber">
+            Open This Corridor in Live Map Console
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPOSITION 4: ASYMMETRIC BENTO GRID (8+4 OVER 4+4+4) — TRI-BEAST & MATH ARCHITECTURE -->
+    <section id="sec-bento" class="wf-bento-section">
+      <div class="wf-container">
+        <div class="wf-split-head">
+          <h2>Built for the physics of Indian freight</h2>
+          <p>Why a single-mode GPS router fails on multi-modal supply chains—and how Vyaghra Trishakti solves it.</p>
+        </div>
+
+        <div class="wf-bento-grid">
+          <!-- Span 8: Mathematical Objective & 4-Solver Architecture -->
+          <article class="wf-bento-cell span-8" id="sec-compare">
+            <div class="wf-cell-tag">MATHEMATICAL OBJECTIVE FUNCTION (MM-CVRPTW)</div>
+            <h3>Minimizing total Rupee expenditure across 10<sup>23</sup> permutations</h3>
+            <p>
+              Instead of routing one truck at a time, the engine builds three mode-specific distance and travel-time matrices—factoring in <strong>1.27x National Highway circuity</strong>, <strong>1.18x Dedicated Freight Corridor rail geometry</strong>, and <strong>1.34x coastal headland navigation around Kanyakumari</strong>.
+            </p>
+            <div class="wf-math-plate">
+              Minimize Z = Σ [ C<sub>fixed, k</sub> + (c<sub>km, k</sub> × D<sub>k</sub>) + (c<sub>hr, k</sub> × T<sub>k</sub>) + P<sub>SLA-Late</sub>(k) + P<sub>Overload</sub>(k) ]
+            </div>
+            <div class="wf-solver-strip">
+              <div>
+                <strong>1. Naive Sequential</strong>
+                <span>Round-robin arrival baseline</span>
+              </div>
+              <div>
+                <strong>2. Nearest-Neighbor</strong>
+                <span>Greedy spatial + SLA urgency</span>
+              </div>
+              <div>
+                <strong>3. Clarke-Wright + 2-Opt</strong>
+                <span>Pairwise savings &amp; loop untangling</span>
+              </div>
+              <div>
+                <strong>4. Bharat Hybrid Meta</strong>
+                <span>2-Opt + Or-Opt + Cross-Carrier Swap</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Span 4: The Engraved Emblem Identity -->
+          <article class="wf-bento-cell span-4 wf-bento-dark">
+            <div class="wf-cell-tag">SOVEREIGN HERALDRY</div>
+            <h3>The Tri-Beast Crest</h3>
+            <p>
+              Three apex forces united in one emblem: the Tiger of the land, the Eagle of high-altitude vision, and the Shark &amp; Leviathan of the seas.
+            </p>
+            <img src="/assets/vyaghra-emblem.jpg" alt="Vyaghra Trishakti Crest" class="wf-bento-crest" />
+          </article>
+
+          <!-- Span 4: Tiger (Road) -->
+          <article class="wf-bento-cell span-4">
+            <div class="wf-mode-header">
+              <span class="sq-orange"></span>
+              <strong>DOMAIN 01 // ROAD (NH)</strong>
+            </div>
+            <h3>The Royal Bengal Tiger</h3>
+            <p>
+              Commands 1.46 lakh km of National Highways (NH-48, NH-44, NH-16). Routes <strong>Tata Prima 5530.S</strong> and <strong>Ashok Leyland AVTR</strong> heavy trucks (₹40–44/km, 58 km/h) into MIDC, GIDC, and SIPCOT industrial clusters, acting as an automatic bridge if a rail rake fails.
+            </p>
+          </article>
+
+          <!-- Span 4: Eagle (Rail) -->
+          <article class="wf-bento-cell span-4">
+            <div class="wf-mode-header">
+              <span class="sq-cobalt"></span>
+              <strong>DOMAIN 02 // RAILWAYS (DFC)</strong>
+            </div>
+            <h3>The Soaring Garuda Eagle</h3>
+            <p>
+              Commands high-speed trunk haulage across the Western &amp; Eastern Dedicated Freight Corridors (WDFC/EDFC). Routes <strong>WAG-12B CONCOR Double-Stack</strong> electric rakes (₹25–28/km, 75 km/h) linking Dadri, Nagpur MIHAN, Kanpur, Dankuni, and Whitefield ICDs at 73% lower CO₂.
+            </p>
+          </article>
+
+          <!-- Span 4: Shark & Whale (Sea) -->
+          <article class="wf-bento-cell span-4">
+            <div class="wf-mode-header">
+              <span class="sq-emerald"></span>
+              <strong>DOMAIN 03 // COASTAL SEA</strong>
+            </div>
+            <h3>The Shark &amp; Blue Whale</h3>
+            <p>
+              Commands India’s 7,516 km Sagarmala coastline across the Arabian Sea and Bay of Bengal. Routes <strong>SCI Container Feeders</strong> and <strong>Ro-Ro Vessels</strong> (₹17–19/km, 8,500+ kg payload) linking Mundra, Kandla, JNPT, Kochi, Tuticorin, Chennai, Vizag, and Paradip.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPOSITION 5: WAYFIND CORRIDOR SIGNAGE STEPS & CLOSING CONSOLE LAUNCH -->
+    <section id="sec-guide" class="wf-steps-section">
+      <div class="wf-container">
+        <div class="wf-split-head">
+          <h2>Operator protocol inside the console</h2>
+          <p>Click "Platform Guide" in the top-right corner of the console anytime for an interactive spotlight walkthrough.</p>
+        </div>
+
+        <ol class="wf-signage-steps">
+          <li class="wf-sign-plate">
+            <div class="wf-sign-num">01</div>
+            <h3>Select Corridor &amp; Mode Filter</h3>
+            <p>Switch between All-India, Western DFC, Southern Peninsula, and Eastern Sagarmala, and isolate Road, Rail, or Sea on the cartographic canvas.</p>
+          </li>
+          <li class="wf-sign-plate">
+            <div class="wf-sign-num">02</div>
+            <h3>Compare Before vs. After</h3>
+            <p>Toggle "Before vs. After" on the map toolbar to overlay dashed crimson manual dispatch paths against untangled optimal routes.</p>
+          </li>
+          <li class="wf-sign-plate">
+            <div class="wf-sign-num">03</div>
+            <h3>Inject Monsoon &amp; Breakdown Shocks</h3>
+            <p>Trigger NH Monsoon Congestion, block the Nagpur-Itarsi trunk corridor, or mark a truck/rake "Down" to watch instant cargo re-allocation.</p>
+          </li>
+          <li class="wf-sign-plate">
+            <div class="wf-sign-num">04</div>
+            <h3>Simulate on IST &amp; Export</h3>
+            <p>Press "Play Live Dispatch" to watch NH trucks, DFC trains, and coastal ships move on Indian Standard Time, then export CSV or JSON manifests.</p>
+          </li>
+        </ol>
+
+        <div class="wf-closing-plate">
+          <div class="wf-closing-copy">
+            <h2>Enter the Vyaghra Trishakti Command Console.</h2>
+            <p>All 4 Indian freight grids, 6 multi-modal carriers, and 4 mathematical solvers are initialized.</p>
+          </div>
+          <div class="wf-cta-pair" style="margin-top:0">
+            <button type="button" id="footerLaunchWithGuideBtn" class="wf-btn wf-btn-amber wf-btn-lg">
+              Launch with 7-Step Spotlight Guide
+            </button>
+            <button type="button" id="footerLaunchEngineBtn" class="wf-btn wf-btn-cobalt wf-btn-lg">
+              Enter Live Command Console
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========================================================================
+       VIEW 2: MAIN INTERACTIVE TRI-MODAL COMMAND CENTER (WAYFIND + RIM WORKBENCH)
+       ======================================================================== -->
+  <div id="commandCenterView" class="command-center-view hidden">
+    <!-- Slim 44px Single-Line Operational Navbar (No Side Logo or Chunky Title) -->
+    <header class="topbar">
+      <!-- Left Inline Corridor & Solver Controls (Tour Step 1 Target) -->
+      <div class="topbar-center-controls" id="tourTargetCorridor">
+        <select id="citySelect" class="select-input" aria-label="India Freight Corridor">
+          <option value="pan_india">Corridor: All-India Tri-Modal Grid</option>
+          <option value="western_corridor">Corridor: Western DFC &amp; Arabian Sea</option>
+          <option value="southern_peninsula">Corridor: Southern Peninsula Grid</option>
+          <option value="eastern_industrial">Corridor: Eastern Industrial Grid</option>
+        </select>
+
+        <select id="algorithmSelect" class="select-input" aria-label="Optimization Solver">
+          <option value="hybrid_meta">Solver: Bharat Hybrid Metaheuristic</option>
+          <option value="clarke_wright">Solver: Clarke-Wright + 2-Opt</option>
+          <option value="nearest_neighbor">Solver: Greedy Nearest-Neighbor</option>
+          <option value="naive">Solver: Naive Manual Baseline</option>
+        </select>
+
+        <select id="stopCountSelect" class="select-input compact" aria-label="Freight Nodes">
+          <option value="16">16 Hubs</option>
+          <option value="24" selected>24 Hubs</option>
+          <option value="32">32 Hubs</option>
+          <option value="44">44 Hubs</option>
+        </select>
+
+        <button id="regenerateBtn" class="btn btn-header-sub" title="Shuffle freight hub coordinates">
+          Shuffle Hubs
+        </button>
+
+        <span class="status-badge" id="engineStatusBadge">Solved in 1.3 ms</span>
+      </div>
+
+      <!-- Right Action Controls + Top-Right Interactive Guide Button -->
+      <div class="topbar-right-actions">
+        <button id="optimizeBtn" class="btn btn-pop-orange compact-nav-btn">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+          </svg>
+          Optimize
+        </button>
+
+        <button id="exportCsvBtn" class="btn btn-header-sub" title="Download Multi-Modal Dispatch Manifest CSV">
+          Export CSV
+        </button>
+
+        <button type="button" id="openBriefingBtn" class="btn btn-header-sub" title="Return to Opening Briefing Page">
+          Overview
+        </button>
+
+        <button type="button" id="commandThemeToggleBtn" class="btn btn-header-sub" title="Switch between Platform Light and Rim Night themes">
+          Theme: Platform Light
+        </button>
+
+        <button type="button" id="startGuideBtn" class="btn btn-guide-spotlight" title="Launch Step-by-Step Interactive Guide showing how to use every panel">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01" />
+          </svg>
+          Platform Guide
+        </button>
+      </div>
+    </header>
+
+    <!-- Seamless 6-Column Architectural Telemetry Strip (Tour Step 2 Target) -->
+    <section class="kpi-ribbon" id="tourTargetKpis" aria-label="Key Performance Indicators">
+      <div class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-label">Total Freight Cost</span>
+          <span class="kpi-pill positive" id="kpiCostSavingsPill">-0% saved</span>
+        </div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpiTotalCost">₹0</span>
+          <span class="kpi-baseline" id="kpiBaselineCost">vs ₹0 naive</span>
+        </div>
+        <div class="kpi-footer" id="kpiAnnualSavings">Annual Savings: ₹0 / yr</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-label">Corridor Distance</span>
+          <span class="kpi-pill positive" id="kpiDistanceSavingsPill">-0% km</span>
+        </div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpiTotalDistance">0.0 km</span>
+          <span class="kpi-baseline" id="kpiBaselineDistance">vs 0.0 km naive</span>
+        </div>
+        <div class="kpi-footer" id="kpiDistanceSavedSub">0.0 km overlapping corridor distance eliminated</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-label">Tri-Modal Split</span>
+          <span class="kpi-pill neutral" id="kpiCostPerStop">₹0 / hub</span>
+        </div>
+        <div class="kpi-value-row mode-split-row" id="kpiModeSplitValues">
+          <span class="mode-stat-chip road">Road 0</span>
+          <span class="mode-stat-chip rail">Rail 0</span>
+          <span class="mode-stat-chip sea">Sea 0</span>
+        </div>
+        <div class="kpi-footer" id="kpiModeCostBreakdown">Road: ₹0 • Rail: ₹0 • Sea: ₹0</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-label">On-Time SLA</span>
+          <span class="kpi-pill positive" id="kpiSlaBadge">100% SLA</span>
+        </div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpiOnTimePct">100%</span>
+          <span class="kpi-baseline" id="kpiSlaDelta">+0 pts vs baseline</span>
+        </div>
+        <div class="kpi-footer" id="kpiSlaBreakdown">0 On-Time • 0 Tight • 0 Late</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-label">Payload Fill Rate</span>
+          <span class="kpi-pill neutral" id="kpiActiveVehiclesPill">0/0 Carriers</span>
+        </div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpiUtilization">0%</span>
+          <span class="kpi-baseline" id="kpiTotalCargoWeight">0 kg cargo</span>
+        </div>
+        <div class="kpi-footer" id="kpiDurationBreakdown">Total Transit: 0.0h (Hours Saved: 0.0h)</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-label">Carbon &amp; Latency</span>
+          <span class="kpi-pill positive" id="kpiRuntimePill">0.0 ms</span>
+        </div>
+        <div class="kpi-value-row">
+          <span class="kpi-value" id="kpiCo2Total">0.0 kg</span>
+          <span class="kpi-baseline" id="kpiCo2Saved">-0.0 kg CO₂</span>
+        </div>
+        <div class="kpi-footer" id="kpiSolverNameSub">Solver: Bharat Hybrid Metaheuristic</div>
+      </div>
+    </section>
+
+    <!-- Main 3-Column Ruled Workbench Grid -->
+    <main class="workspace-grid">
+      <!-- LEFT COLUMN: Dynamic Disruptions ("What-If") & Multi-Modal Fleet Manager -->
+      <aside class="panel panel-left">
+        <div class="panel-section" id="tourTargetDisruptions">
+          <div class="section-header">
+            <h2>Disruption Simulator</h2>
+            <span class="section-tag">Dynamic Detour</span>
+          </div>
+          <p class="section-desc">
+            Inject monsoon highway bottlenecks, ghat/rail maintenance blocks, or urgent cargo across India.
+          </p>
+
+          <div class="disruption-grid">
+            <button id="toggleTrafficZoneBtn" class="disruption-btn">
+              <div class="disruption-btn-top">
+                <span class="disruption-dot amber"></span>
+                <strong>NH Monsoon / Ghat Congestion</strong>
+                <span class="state-chip" id="trafficZoneState">Off</span>
+              </div>
+              <small id="trafficZoneDesc">Adds a 2.0x delay across National Highway expressway corridors</small>
+            </button>
+
+            <button id="toggleRoadblockBtn" class="disruption-btn">
+              <div class="disruption-btn-top">
+                <span class="disruption-dot red"></span>
+                <strong>Trunk Rail &amp; Highway Corridor Block</strong>
+                <span class="state-chip" id="roadblockState">Off</span>
+              </div>
+              <small id="roadblockDesc">Simulates maintenance/landslide block forcing intermodal detours</small>
+            </button>
+
+            <div class="rush-order-box">
+              <div class="rush-order-row">
+                <select id="rushModeSelect" class="select-input compact" aria-label="Select urgent cargo mode">
+                  <option value="road">Road (NH)</option>
+                  <option value="rail">Rail (DFC)</option>
+                  <option value="sea">Sea (Port)</option>
+                </select>
+                <button id="injectRushOrderBtn" class="btn-mini">+ Inject Urgent Cargo</button>
+              </div>
+              <small>Adds a high-priority shipment in the chosen transport mode &amp; re-optimizes</small>
+            </div>
+
+            <!-- Live External APIs Quick Telemetry Box -->
+            <div class="live-api-quick-box" id="liveApiQuickBox">
+              <div class="disruption-btn-top">
+                <span class="disruption-dot emerald"></span>
+                <strong>Live India APIs (Meteo • OSRM • ULIP)</strong>
+                <span class="state-chip on" id="liveApiQuickBadge">LIVE</span>
+              </div>
+              <small id="liveApiQuickSummary">Connecting Open-Meteo India Weather, OSRM NH-48 &amp; FOIS/FASTag...</small>
+              <div class="live-api-quick-actions">
+                <button type="button" id="applyLiveApiBtn" class="btn-mini">Apply Live API to Solver</button>
+                <button type="button" id="inspectLiveApiBtn" class="btn-mini btn-mini-outline">View Feeds</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider-control">
+            <div class="slider-header">
+              <label for="trafficMultiplierSlider">NH Traffic Factor</label>
+              <span id="trafficMultiplierValue" class="mono-badge">1.00x (Normal Flow)</span>
+            </div>
+            <input
+              type="range"
+              id="trafficMultiplierSlider"
+              min="0.85"
+              max="2.0"
+              step="0.05"
+              value="1.0"
+            />
+          </div>
+        </div>
+
+        <div class="panel-section fleet-section" id="tourTargetFleet">
+          <div class="section-header">
+            <h2>Tri-Modal Fleet</h2>
+            <button id="addVehicleBtn" class="btn-mini">+ Add Carrier</button>
+          </div>
+          <p class="section-desc">
+            Click any Truck, Rail Rake, or Coastal Vessel to isolate its corridor, or toggle <strong>Active / Down</strong>.
+          </p>
+          <div id="fleetListContainer" class="fleet-list"></div>
+        </div>
+      </aside>
+
+      <!-- CENTER COLUMN: Interactive India Geospatial Map & Live Dispatch Simulator -->
+      <section class="panel panel-center">
+        <div class="map-toolbar" id="tourTargetMapToolbar">
+          <div class="map-toolbar-row">
+            <div class="toolbar-group">
+              <span class="toolbar-label">Mode:</span>
+              <div class="segmented-control" id="modeFilterToggle">
+                <button data-mode-filter="all" class="seg-btn active">All Modes</button>
+                <button data-mode-filter="road" class="seg-btn">Road (NH)</button>
+                <button data-mode-filter="rail" class="seg-btn">Rail (DFC)</button>
+                <button data-mode-filter="sea" class="seg-btn">Sea (Ports)</button>
+              </div>
+            </div>
+
+            <div class="toolbar-group zoom-controls">
+              <button id="zoomInBtn" class="icon-btn" title="Zoom In">+</button>
+              <button id="zoomOutBtn" class="icon-btn" title="Zoom Out">&minus;</button>
+              <button id="resetViewBtn" class="icon-btn text" title="Fit India Network">Fit Map</button>
+            </div>
+          </div>
+
+          <div class="map-toolbar-row">
+            <div class="toolbar-group">
+              <span class="toolbar-label">Layer:</span>
+              <div class="segmented-control" id="routeViewToggle">
+                <button data-view="optimized" class="seg-btn active">Optimized</button>
+                <button data-view="split" class="seg-btn">Before vs. After</button>
+                <button data-view="baseline" class="seg-btn">Naive Baseline</button>
+              </div>
+            </div>
+
+            <div class="toolbar-group">
+              <span class="toolbar-label">Action:</span>
+              <div class="segmented-control" id="mapClickModeToggle">
+                <button data-mode="inspect" class="seg-btn active">Inspect</button>
+                <button data-mode="add_stop" class="seg-btn">+ Add Hub</button>
+                <button data-mode="move_depot" class="seg-btn">Move MMLP</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- High-DPI Interactive India Geospatial Canvas Container -->
+        <div class="map-viewport" id="mapViewport">
+          <canvas id="geoCanvas"></canvas>
+
+          <!-- Floating Legend Overlay -->
+          <div class="map-legend">
+            <div class="legend-item">
+              <span class="legend-symbol depot"></span>
+              <span>Origin Multi-Modal Hub (MMLP)</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-line road-line"></span>
+              <span>Road Freight (NH / Expressways)</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-line rail-line"></span>
+              <span>Railway Rake (WDFC / EDFC / CONCOR)</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-line sea-line"></span>
+              <span>Coastal Shipping (Sagarmala Ports)</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-symbol baseline-line"></span>
+              <span>Unoptimized Manual Baseline</span>
+            </div>
+          </div>
+
+          <!-- Floating Savings Callout Banner on Map -->
+          <div class="map-Overlay-banner" id="mapSavingsBanner">
+            <div class="banner-stat">
+              <span class="banner-label">Tri-Modal Optimization Gain</span>
+              <strong id="bannerSavingsText">Saved ₹0 (-0%) &amp; 0.0 km</strong>
+            </div>
+            <div class="banner-divider"></div>
+            <div class="banner-stat">
+              <span class="banner-label">Active View</span>
+              <strong id="bannerFilterText">All Modes (Road • Rail • Sea)</strong>
+            </div>
+            <button id="clearVehicleFilterBtn" class="btn-mini hidden">Reset Filter</button>
+          </div>
+
+          <!-- Interactive Hover Tooltip -->
+          <div id="mapTooltip" class="map-tooltip hidden"></div>
+        </div>
+
+        <!-- Live Dispatch Fleet Playback Simulator Bar (Tour Step 6 Target) -->
+        <div class="simulation-bar" id="tourTargetSimBar">
+          <div class="sim-top-row">
+            <div class="sim-controls">
+              <button id="simPlayPauseBtn" class="btn btn-sim-play">
+                Play Live Dispatch
+              </button>
+              <button id="simResetBtn" class="btn btn-secondary compact">
+                Reset
+              </button>
+              <div class="segmented-control compact" id="simSpeedToggle">
+                <button data-speed="1" class="seg-btn active">1x</button>
+                <button data-speed="2" class="seg-btn">2x</button>
+                <button data-speed="4" class="seg-btn">4x</button>
+              </div>
+            </div>
+
+            <div class="sim-status-strip">
+              <span class="sim-clock" id="simClockDisplay">06:00 IST</span>
+              <span class="sim-progress-label" id="simStatusLabel">Ready at Origin MMLP • Press Play to simulate Road, Rail &amp; Sea dispatch</span>
+            </div>
+
+            <div class="sim-telemetry">
+              <div class="sim-stat">
+                <span class="sim-stat-label">Hubs</span>
+                <strong id="simDeliveredCount">0 / 0</strong>
+              </div>
+              <div class="sim-stat">
+                <span class="sim-stat-label">Transit</span>
+                <strong id="simEnRouteVehicles">0 Carriers</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-bottom-row">
+            <input
+              type="range"
+              id="simProgressSlider"
+              min="0"
+              max="1000"
+              value="0"
+              class="sim-slider"
+              aria-label="Dispatch simulation timeline"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: Driver/Rake/Vessel Manifests, 4-Solver Benchmark, Hubs & Live APIs (Tour Step 7 Target) -->
+      <aside class="panel panel-right" id="tourTargetManifest">
+        <div class="tab-bar" role="tablist">
+          <button class="tab-btn active" data-tab="manifest">Manifest</button>
+          <button class="tab-btn" data-tab="benchmark">Benchmark</button>
+          <button class="tab-btn" data-tab="orders">Hubs (<span id="tabOrderCount">24</span>)</button>
+          <button class="tab-btn" data-tab="explainer">Live APIs</button>
+        </div>
+
+        <!-- TAB 1: Turn-by-Turn Multi-Modal Manifest -->
+        <div class="tab-content active" id="tab-manifest">
+          <div class="manifest-toolbar">
+            <label for="manifestVehicleFilter">Carrier:</label>
+            <select id="manifestVehicleFilter" class="select-input compact">
+              <option value="all">All Active Carriers (Road • Rail • Sea)</option>
+            </select>
+            <button id="exportJsonBtn" class="btn-mini">JSON</button>
+          </div>
+          <div id="manifestContainer" class="manifest-list"></div>
+        </div>
+
+        <!-- TAB 2: 4-Algorithm Side-by-Side Benchmark -->
+        <div class="tab-content" id="tab-benchmark">
+          <div class="section-header">
+            <h2>Algorithm Benchmark Matrix (INR ₹)</h2>
+            <button id="runBenchmarkBtn" class="btn-mini">Re-Run All 4</button>
+          </div>
+          <p class="section-desc">
+            Compare all 4 solvers across Indian Road highways, Railway rakes, and Coastal Sea vessels.
+          </p>
+          <div id="benchmarkContainer" class="benchmark-list"></div>
+        </div>
+
+        <!-- TAB 3: Freight Hubs & Mode/Priority Constraints -->
+        <div class="tab-content" id="tab-orders">
+          <div class="orders-toolbar">
+            <input
+              type="text"
+              id="orderSearchInput"
+              class="text-input"
+              placeholder="Search city, port, ICD, state, or mode..."
+            />
+            <button id="addRandomOrderBtn" class="btn-mini">+ Add Hub</button>
+          </div>
+          <div id="ordersListContainer" class="orders-list"></div>
+        </div>
+
+        <!-- TAB 4: Live India External APIs, Crest Symbolism & Guide -->
+        <div class="tab-content" id="tab-explainer">
+          <div class="section-header">
+            <h2>Live External API Telemetry</h2>
+            <button type="button" id="refreshLiveApiBtn" class="btn-mini">Sync Now</button>
+          </div>
+          <div id="liveApiTelemetryContainer" class="live-api-console">
+            <div class="explainer-card">
+              <p>Fetching live Open-Meteo India Weather, OSRM Highway Routing, and ULIP/FASTag/FOIS feeds...</p>
+            </div>
+          </div>
+
+          <div class="explainer-card crest-sidebar-card">
+            <img src="/assets/vyaghra-emblem.jpg" alt="Vyaghra Trishakti Crest" class="sidebar-crest-img" />
+            <h3>Vyaghra Trishakti Emblem</h3>
+            <p>
+              <strong>Royal Bengal Tiger (Center — Blaze Orange):</strong> Commands National Highways (NH-48, NH-44, NH-16) and inland industrial clusters.<br />
+              <strong>Garuda Eagle (Crown — Electric Cobalt):</strong> High-altitude route intelligence and WDFC/EDFC railway velocity.<br />
+              <strong>Shark &amp; Blue Whale (Sides — Emerald Jade):</strong> Sagarmala coastal shipping across the Arabian Sea &amp; Bay of Bengal.
+            </p>
+          </div>
+
+          <div class="explainer-card">
+            <h3>Need a Walkthrough?</h3>
+            <p style="margin-bottom:10px">
+              Click below to launch the interactive step-by-step spotlight guide that points to every control in the Command Center.
+            </p>
+            <button type="button" id="sidebarStartGuideBtn" class="btn btn-guide-spotlight" style="width:100%">
+              Launch Interactive Platform Guide
+            </button>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- ========================================================================
+       INTERACTIVE STEP-BY-STEP SPOTLIGHT TOUR OVERLAY ("HERE -> HERE -> HERE")
+       ======================================================================== -->
+  <div id="tourOverlay" class="tour-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="tourStepTitle">
+    <div id="tourSpotlightBox" class="tour-spotlight-box"></div>
+    <div id="tourPopover" class="tour-popover">
+      <div class="tour-popover-header">
+        <span id="tourStepCounter" class="tour-step-badge">STEP 1 OF 7</span>
+        <button type="button" id="tourCloseBtn" class="tour-close-btn" title="Close Guide">&times;</button>
+      </div>
+      <h3 id="tourStepTitle" class="tour-popover-title">Select Your India Freight Corridor</h3>
+      <p id="tourStepBody" class="tour-popover-body">
+        Explanation of what this area is used for.
+      </p>
+      <div class="tour-popover-footer">
+        <div id="tourDotsContainer" class="tour-dots"></div>
+        <div class="tour-nav-btns">
+          <button type="button" id="tourPrevBtn" class="btn btn-secondary compact">Previous</button>
+          <button type="button" id="tourNextBtn" class="btn btn-pop-cobalt compact">Next Here &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/engine.js"></script>
+  <script src="/js/scenarios.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
